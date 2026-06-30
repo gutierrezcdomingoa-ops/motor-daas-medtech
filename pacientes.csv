@@ -1,0 +1,1001 @@
+id_paciente,edad,genero,diagnostico,dias_estancia,costo_tratamiento_usd
+MED-0001,87,Femenino,Migraña,6,926.65
+MED-0002,56,Femenino,Asma Bronquial,2,4246.96
+MED-0003,38,Femenino,Gastritis Crónica,3,942.4
+MED-0004,51,Femenino,Migraña,13,600.92
+MED-0005,30,Masculino,Hipertensión Esencial,7,3072.1
+MED-0006,22,Masculino,Asma Bronquial,4,2142.19
+MED-0007,44,Masculino,Hipertensión Esencial,9,566.87
+MED-0008,67,Femenino,Asma Bronquial,4,4785.0
+MED-0009,27,Femenino,Gastritis Crónica,8,2388.68
+MED-0010,51,Masculino,Migraña,12,4627.83
+MED-0011,76,Masculino,Asma Bronquial,1,933.64
+MED-0012,74,Masculino,Hipertensión Esencial,14,741.49
+MED-0013,69,Masculino,Gastritis Crónica,10,3397.81
+MED-0014,57,Femenino,Diabetes Tipo 2,8,4134.2
+MED-0015,69,Masculino,Gastritis Crónica,3,3501.61
+MED-0016,37,Masculino,Diabetes Tipo 2,13,1244.46
+MED-0017,87,Femenino,Hipertensión Esencial,13,2148.68
+MED-0018,47,Femenino,Hipertensión Esencial,3,1088.2
+MED-0019,25,Femenino,Diabetes Tipo 2,9,2735.91
+MED-0020,36,Masculino,Gastritis Crónica,12,2475.95
+MED-0021,38,Masculino,Diabetes Tipo 2,8,1031.29
+MED-0022,40,Masculino,Gastritis Crónica,6,2448.89
+MED-0023,70,Femenino,Asma Bronquial,8,2873.28
+MED-0024,45,Masculino,Diabetes Tipo 2,12,4642.75
+MED-0025,22,Masculino,Gastritis Crónica,10,273.86
+MED-0026,63,Masculino,Hipertensión Esencial,6,2268.13
+MED-0027,22,Femenino,Gastritis Crónica,1,3895.07
+MED-0028,52,Femenino,Diabetes Tipo 2,7,326.65
+MED-0029,68,Masculino,Hipertensión Esencial,3,193.56
+MED-0030,65,Masculino,Gastritis Crónica,6,2354.51
+MED-0031,48,Femenino,Diabetes Tipo 2,6,484.64
+MED-0032,85,Masculino,Diabetes Tipo 2,7,1160.38
+MED-0033,83,Femenino,Migraña,9,865.16
+MED-0034,22,Femenino,Hipertensión Esencial,12,4578.72
+MED-0035,30,Masculino,Diabetes Tipo 2,10,990.27
+MED-0036,68,Masculino,Gastritis Crónica,1,1975.96
+MED-0037,46,Masculino,Diabetes Tipo 2,6,2766.95
+MED-0038,62,Masculino,Migraña,8,1591.28
+MED-0039,74,Masculino,Migraña,8,4603.71
+MED-0040,68,Femenino,Gastritis Crónica,5,764.53
+MED-0041,61,Masculino,Diabetes Tipo 2,4,1256.07
+MED-0042,53,Masculino,Asma Bronquial,12,4876.69
+MED-0043,47,Masculino,Hipertensión Esencial,2,4066.33
+MED-0044,67,Masculino,Gastritis Crónica,14,4518.57
+MED-0045,82,Masculino,Diabetes Tipo 2,9,3762.04
+MED-0046,36,Femenino,Diabetes Tipo 2,4,1452.16
+MED-0047,82,Masculino,Diabetes Tipo 2,7,1064.05
+MED-0048,64,Masculino,Gastritis Crónica,5,934.77
+MED-0049,26,Masculino,Diabetes Tipo 2,5,544.36
+MED-0050,26,Masculino,Hipertensión Esencial,1,3003.88
+MED-0051,85,Femenino,Diabetes Tipo 2,8,1750.32
+MED-0052,48,Masculino,Hipertensión Esencial,13,1717.15
+MED-0053,46,Femenino,Diabetes Tipo 2,2,4400.27
+MED-0054,61,Femenino,Gastritis Crónica,8,3117.21
+MED-0055,61,Masculino,Diabetes Tipo 2,1,610.76
+MED-0056,79,Masculino,Migraña,12,2866.82
+MED-0057,84,Femenino,Diabetes Tipo 2,2,3728.76
+MED-0058,58,Femenino,Diabetes Tipo 2,10,3458.81
+MED-0059,64,Masculino,Hipertensión Esencial,4,174.19
+MED-0060,74,Femenino,Hipertensión Esencial,4,4472.75
+MED-0061,75,Masculino,Gastritis Crónica,6,164.51
+MED-0062,21,Femenino,Migraña,11,445.2
+MED-0063,23,Masculino,Asma Bronquial,10,4304.29
+MED-0064,64,Femenino,Diabetes Tipo 2,1,3602.09
+MED-0065,80,Masculino,Hipertensión Esencial,6,2748.31
+MED-0066,50,Masculino,Gastritis Crónica,3,2789.64
+MED-0067,42,Femenino,Migraña,10,3083.33
+MED-0068,65,Masculino,Diabetes Tipo 2,12,4877.32
+MED-0069,46,Masculino,Gastritis Crónica,10,4699.63
+MED-0070,56,Masculino,Asma Bronquial,3,4734.5
+MED-0071,61,Masculino,Migraña,4,4029.83
+MED-0072,65,Femenino,Asma Bronquial,2,3666.26
+MED-0073,53,Femenino,Hipertensión Esencial,11,2348.09
+MED-0074,80,Femenino,Asma Bronquial,6,1737.74
+MED-0075,49,Femenino,Migraña,1,4750.98
+MED-0076,31,Masculino,Hipertensión Esencial,1,1912.42
+MED-0077,70,Masculino,Diabetes Tipo 2,14,3974.19
+MED-0078,46,Femenino,Gastritis Crónica,5,2777.07
+MED-0079,20,Femenino,Gastritis Crónica,4,665.73
+MED-0080,63,Masculino,Gastritis Crónica,4,1497.25
+MED-0081,69,Masculino,Asma Bronquial,2,4758.49
+MED-0082,77,Femenino,Hipertensión Esencial,14,3598.55
+MED-0083,67,Femenino,Asma Bronquial,12,4322.0
+MED-0084,61,Masculino,Diabetes Tipo 2,8,4138.48
+MED-0085,25,Masculino,Asma Bronquial,12,2483.24
+MED-0086,20,Femenino,Hipertensión Esencial,1,2303.23
+MED-0087,52,Masculino,Gastritis Crónica,8,967.05
+MED-0088,20,Masculino,Asma Bronquial,9,4437.53
+MED-0089,27,Femenino,Gastritis Crónica,7,3977.07
+MED-0090,66,Masculino,Hipertensión Esencial,5,1347.71
+MED-0091,78,Masculino,Diabetes Tipo 2,2,2054.36
+MED-0092,45,Femenino,Asma Bronquial,7,1151.29
+MED-0093,81,Masculino,Gastritis Crónica,9,1400.1
+MED-0094,39,Femenino,Hipertensión Esencial,13,2304.12
+MED-0095,34,Masculino,Diabetes Tipo 2,7,3299.9
+MED-0096,36,Femenino,Gastritis Crónica,12,2901.1
+MED-0097,21,Femenino,Diabetes Tipo 2,3,589.66
+MED-0098,63,Femenino,Asma Bronquial,13,2008.75
+MED-0099,59,Masculino,Gastritis Crónica,14,3961.06
+MED-0100,88,Femenino,Asma Bronquial,8,2378.85
+MED-0101,24,Femenino,Gastritis Crónica,9,675.78
+MED-0102,88,Masculino,Asma Bronquial,10,1312.46
+MED-0103,85,Masculino,Diabetes Tipo 2,10,1863.88
+MED-0104,43,Femenino,Diabetes Tipo 2,1,3664.74
+MED-0105,68,Masculino,Asma Bronquial,13,4449.06
+MED-0106,87,Femenino,Asma Bronquial,13,1480.92
+MED-0107,49,Femenino,Asma Bronquial,4,3006.99
+MED-0108,69,Femenino,Diabetes Tipo 2,9,296.03
+MED-0109,71,Masculino,Migraña,6,216.66
+MED-0110,22,Masculino,Hipertensión Esencial,11,905.03
+MED-0111,28,Masculino,Gastritis Crónica,7,183.46
+MED-0112,59,Masculino,Diabetes Tipo 2,11,2558.32
+MED-0113,73,Femenino,Diabetes Tipo 2,1,1139.99
+MED-0114,79,Masculino,Diabetes Tipo 2,3,505.92
+MED-0115,51,Masculino,Diabetes Tipo 2,5,1524.57
+MED-0116,38,Masculino,Migraña,6,4083.86
+MED-0117,28,Masculino,Diabetes Tipo 2,6,542.98
+MED-0118,70,Femenino,Gastritis Crónica,1,792.26
+MED-0119,60,Femenino,Gastritis Crónica,10,4511.32
+MED-0120,19,Masculino,Gastritis Crónica,2,4550.1
+MED-0121,45,Femenino,Asma Bronquial,2,2486.95
+MED-0122,66,Masculino,Hipertensión Esencial,3,3308.58
+MED-0123,34,Femenino,Gastritis Crónica,5,1094.7
+MED-0124,76,Masculino,Hipertensión Esencial,10,2828.84
+MED-0125,77,Masculino,Hipertensión Esencial,14,2711.42
+MED-0126,29,Femenino,Diabetes Tipo 2,6,902.88
+MED-0127,60,Masculino,Gastritis Crónica,7,1979.83
+MED-0128,80,Masculino,Hipertensión Esencial,1,742.27
+MED-0129,19,Femenino,Hipertensión Esencial,7,1909.88
+MED-0130,49,Masculino,Hipertensión Esencial,4,2833.63
+MED-0131,60,Masculino,Gastritis Crónica,14,950.55
+MED-0132,31,Masculino,Diabetes Tipo 2,7,4847.18
+MED-0133,87,Masculino,Asma Bronquial,12,4128.71
+MED-0134,69,Femenino,Migraña,3,4579.08
+MED-0135,77,Femenino,Hipertensión Esencial,7,647.52
+MED-0136,54,Masculino,Hipertensión Esencial,1,2686.62
+MED-0137,33,Femenino,Diabetes Tipo 2,5,1778.23
+MED-0138,18,Masculino,Asma Bronquial,3,662.03
+MED-0139,24,Femenino,Migraña,12,1956.27
+MED-0140,83,Masculino,Diabetes Tipo 2,4,188.56
+MED-0141,46,Masculino,Diabetes Tipo 2,1,3888.62
+MED-0142,73,Masculino,Asma Bronquial,2,1561.53
+MED-0143,86,Masculino,Gastritis Crónica,12,4521.0
+MED-0144,22,Femenino,Diabetes Tipo 2,2,539.73
+MED-0145,33,Masculino,Asma Bronquial,4,952.64
+MED-0146,77,Femenino,Diabetes Tipo 2,11,3717.63
+MED-0147,38,Femenino,Migraña,5,3460.37
+MED-0148,56,Masculino,Diabetes Tipo 2,4,1882.02
+MED-0149,65,Femenino,Gastritis Crónica,4,3818.05
+MED-0150,77,Femenino,Hipertensión Esencial,6,475.24
+MED-0151,29,Femenino,Hipertensión Esencial,10,1121.07
+MED-0152,42,Femenino,Gastritis Crónica,14,3308.98
+MED-0153,53,Femenino,Hipertensión Esencial,12,3558.25
+MED-0154,89,Femenino,Gastritis Crónica,7,3386.78
+MED-0155,42,Masculino,Hipertensión Esencial,6,3092.34
+MED-0156,34,Femenino,Asma Bronquial,8,4442.73
+MED-0157,60,Masculino,Diabetes Tipo 2,5,880.36
+MED-0158,62,Femenino,Diabetes Tipo 2,7,1799.28
+MED-0159,61,Femenino,Diabetes Tipo 2,5,830.9
+MED-0160,48,Masculino,Asma Bronquial,14,2959.69
+MED-0161,81,Femenino,Asma Bronquial,6,2291.44
+MED-0162,78,Masculino,Asma Bronquial,4,2641.37
+MED-0163,67,Masculino,Asma Bronquial,12,628.47
+MED-0164,46,Masculino,Gastritis Crónica,14,1583.32
+MED-0165,24,Femenino,Diabetes Tipo 2,14,1189.25
+MED-0166,51,Femenino,Gastritis Crónica,13,2228.73
+MED-0167,25,Femenino,Gastritis Crónica,6,1166.61
+MED-0168,81,Femenino,Gastritis Crónica,14,238.15
+MED-0169,38,Femenino,Gastritis Crónica,6,2889.74
+MED-0170,45,Femenino,Hipertensión Esencial,4,2795.31
+MED-0171,75,Femenino,Asma Bronquial,4,3804.64
+MED-0172,37,Femenino,Asma Bronquial,9,653.21
+MED-0173,22,Femenino,Hipertensión Esencial,6,2143.19
+MED-0174,77,Femenino,Asma Bronquial,14,2519.05
+MED-0175,53,Masculino,Hipertensión Esencial,12,2651.35
+MED-0176,44,Femenino,Diabetes Tipo 2,2,2252.84
+MED-0177,61,Masculino,Gastritis Crónica,3,1514.39
+MED-0178,48,Femenino,Migraña,13,4337.29
+MED-0179,84,Femenino,Asma Bronquial,9,2531.83
+MED-0180,60,Femenino,Asma Bronquial,10,2951.35
+MED-0181,60,Masculino,Hipertensión Esencial,7,2977.41
+MED-0182,24,Femenino,Migraña,5,2340.06
+MED-0183,49,Femenino,Hipertensión Esencial,2,875.28
+MED-0184,40,Femenino,Gastritis Crónica,11,2607.26
+MED-0185,20,Masculino,Migraña,6,1600.42
+MED-0186,19,Masculino,Migraña,10,4968.03
+MED-0187,23,Femenino,Asma Bronquial,10,1120.44
+MED-0188,29,Masculino,Hipertensión Esencial,14,3373.2
+MED-0189,53,Masculino,Asma Bronquial,7,1962.93
+MED-0190,66,Masculino,Gastritis Crónica,9,4229.88
+MED-0191,54,Femenino,Gastritis Crónica,5,4889.58
+MED-0192,56,Masculino,Gastritis Crónica,10,3428.85
+MED-0193,46,Femenino,Gastritis Crónica,8,4849.35
+MED-0194,84,Femenino,Diabetes Tipo 2,13,4715.07
+MED-0195,42,Femenino,Asma Bronquial,11,1956.24
+MED-0196,65,Femenino,Asma Bronquial,14,2580.03
+MED-0197,70,Femenino,Diabetes Tipo 2,8,1753.65
+MED-0198,19,Femenino,Gastritis Crónica,12,3832.97
+MED-0199,39,Femenino,Gastritis Crónica,10,2874.69
+MED-0200,61,Masculino,Asma Bronquial,6,3009.15
+MED-0201,88,Masculino,Asma Bronquial,12,4087.75
+MED-0202,37,Masculino,Diabetes Tipo 2,2,3266.03
+MED-0203,21,Masculino,Diabetes Tipo 2,10,1331.56
+MED-0204,20,Masculino,Diabetes Tipo 2,12,807.9
+MED-0205,40,Femenino,Diabetes Tipo 2,11,4828.71
+MED-0206,47,Masculino,Diabetes Tipo 2,13,2240.43
+MED-0207,60,Masculino,Asma Bronquial,7,2631.62
+MED-0208,76,Masculino,Migraña,1,622.7
+MED-0209,40,Masculino,Gastritis Crónica,2,4173.56
+MED-0210,46,Masculino,Diabetes Tipo 2,7,1974.04
+MED-0211,53,Femenino,Gastritis Crónica,2,1160.26
+MED-0212,34,Femenino,Asma Bronquial,7,277.87
+MED-0213,55,Masculino,Asma Bronquial,7,3974.2
+MED-0214,51,Masculino,Hipertensión Esencial,10,397.83
+MED-0215,72,Masculino,Gastritis Crónica,7,1376.61
+MED-0216,26,Masculino,Diabetes Tipo 2,9,3170.92
+MED-0217,78,Masculino,Diabetes Tipo 2,9,1287.99
+MED-0218,30,Masculino,Gastritis Crónica,2,2094.99
+MED-0219,68,Masculino,Asma Bronquial,7,4718.52
+MED-0220,31,Femenino,Hipertensión Esencial,12,4112.7
+MED-0221,27,Masculino,Asma Bronquial,4,4743.62
+MED-0222,49,Femenino,Gastritis Crónica,5,4765.98
+MED-0223,66,Masculino,Diabetes Tipo 2,6,1129.17
+MED-0224,39,Femenino,Diabetes Tipo 2,8,4435.02
+MED-0225,58,Masculino,Gastritis Crónica,5,3314.66
+MED-0226,59,Femenino,Asma Bronquial,9,3300.19
+MED-0227,83,Masculino,Migraña,12,2279.6
+MED-0228,19,Masculino,Diabetes Tipo 2,2,301.89
+MED-0229,44,Masculino,Gastritis Crónica,8,3103.37
+MED-0230,59,Masculino,Asma Bronquial,12,4523.86
+MED-0231,51,Femenino,Asma Bronquial,9,2715.91
+MED-0232,68,Masculino,Gastritis Crónica,2,2770.21
+MED-0233,65,Femenino,Gastritis Crónica,12,2055.18
+MED-0234,61,Masculino,Diabetes Tipo 2,9,1970.12
+MED-0235,87,Femenino,Diabetes Tipo 2,6,1198.12
+MED-0236,54,Masculino,Asma Bronquial,7,2858.72
+MED-0237,78,Femenino,Migraña,10,634.02
+MED-0238,78,Femenino,Gastritis Crónica,13,2430.15
+MED-0239,21,Femenino,Diabetes Tipo 2,2,4237.57
+MED-0240,42,Femenino,Gastritis Crónica,6,2355.57
+MED-0241,30,Femenino,Gastritis Crónica,12,2323.17
+MED-0242,20,Masculino,Diabetes Tipo 2,2,4673.16
+MED-0243,24,Masculino,Hipertensión Esencial,2,4315.54
+MED-0244,19,Femenino,Migraña,7,1528.54
+MED-0245,57,Masculino,Gastritis Crónica,3,1690.94
+MED-0246,83,Masculino,Gastritis Crónica,7,1878.67
+MED-0247,73,Femenino,Asma Bronquial,3,4376.48
+MED-0248,49,Femenino,Hipertensión Esencial,10,2894.87
+MED-0249,19,Femenino,Diabetes Tipo 2,14,232.26
+MED-0250,47,Femenino,Asma Bronquial,1,3148.65
+MED-0251,55,Masculino,Asma Bronquial,9,1797.04
+MED-0252,31,Femenino,Migraña,11,2897.33
+MED-0253,49,Masculino,Asma Bronquial,10,1263.21
+MED-0254,30,Femenino,Gastritis Crónica,5,1875.74
+MED-0255,78,Femenino,Asma Bronquial,14,3740.06
+MED-0256,26,Masculino,Hipertensión Esencial,5,994.88
+MED-0257,45,Femenino,Diabetes Tipo 2,4,911.07
+MED-0258,56,Masculino,Diabetes Tipo 2,9,173.92
+MED-0259,71,Masculino,Asma Bronquial,2,1736.55
+MED-0260,53,Femenino,Hipertensión Esencial,13,3498.86
+MED-0261,44,Femenino,Diabetes Tipo 2,5,4004.22
+MED-0262,61,Masculino,Asma Bronquial,11,1788.49
+MED-0263,80,Masculino,Asma Bronquial,7,648.26
+MED-0264,77,Masculino,Migraña,1,4100.9
+MED-0265,39,Masculino,Gastritis Crónica,12,1279.48
+MED-0266,22,Femenino,Diabetes Tipo 2,10,1814.85
+MED-0267,34,Femenino,Gastritis Crónica,12,4334.87
+MED-0268,50,Masculino,Asma Bronquial,12,3597.65
+MED-0269,56,Masculino,Hipertensión Esencial,8,3076.7
+MED-0270,30,Masculino,Hipertensión Esencial,8,550.74
+MED-0271,88,Masculino,Diabetes Tipo 2,11,1963.17
+MED-0272,60,Femenino,Gastritis Crónica,11,1697.53
+MED-0273,65,Masculino,Hipertensión Esencial,7,4556.84
+MED-0274,54,Femenino,Diabetes Tipo 2,2,1128.31
+MED-0275,75,Masculino,Gastritis Crónica,7,4549.17
+MED-0276,29,Masculino,Diabetes Tipo 2,10,4414.05
+MED-0277,21,Masculino,Gastritis Crónica,13,1107.68
+MED-0278,72,Femenino,Diabetes Tipo 2,14,460.86
+MED-0279,60,Masculino,Hipertensión Esencial,5,3429.66
+MED-0280,28,Femenino,Gastritis Crónica,7,2797.34
+MED-0281,78,Femenino,Diabetes Tipo 2,8,353.99
+MED-0282,41,Masculino,Diabetes Tipo 2,5,2995.49
+MED-0283,40,Femenino,Migraña,9,1840.07
+MED-0284,68,Femenino,Gastritis Crónica,6,2249.25
+MED-0285,37,Masculino,Gastritis Crónica,7,2051.09
+MED-0286,30,Masculino,Migraña,5,3038.4
+MED-0287,50,Femenino,Asma Bronquial,4,3478.77
+MED-0288,65,Femenino,Hipertensión Esencial,11,4578.2
+MED-0289,46,Masculino,Asma Bronquial,6,2505.89
+MED-0290,52,Masculino,Asma Bronquial,6,4214.18
+MED-0291,84,Femenino,Asma Bronquial,11,4719.43
+MED-0292,63,Masculino,Hipertensión Esencial,10,464.63
+MED-0293,28,Femenino,Diabetes Tipo 2,1,4600.33
+MED-0294,27,Femenino,Migraña,12,331.27
+MED-0295,27,Masculino,Gastritis Crónica,10,791.15
+MED-0296,61,Masculino,Migraña,14,3658.94
+MED-0297,32,Femenino,Hipertensión Esencial,4,3555.42
+MED-0298,51,Femenino,Diabetes Tipo 2,1,4512.65
+MED-0299,78,Masculino,Gastritis Crónica,4,3773.96
+MED-0300,89,Femenino,Gastritis Crónica,11,2398.33
+MED-0301,67,Femenino,Diabetes Tipo 2,13,2467.92
+MED-0302,80,Masculino,Migraña,2,4971.06
+MED-0303,32,Masculino,Hipertensión Esencial,7,493.61
+MED-0304,83,Femenino,Diabetes Tipo 2,2,669.39
+MED-0305,43,Masculino,Hipertensión Esencial,14,260.06
+MED-0306,40,Femenino,Gastritis Crónica,9,1202.88
+MED-0307,31,Masculino,Asma Bronquial,6,695.91
+MED-0308,42,Femenino,Asma Bronquial,4,646.54
+MED-0309,22,Masculino,Gastritis Crónica,8,1983.42
+MED-0310,84,Femenino,Hipertensión Esencial,14,4782.93
+MED-0311,86,Masculino,Diabetes Tipo 2,7,1623.76
+MED-0312,60,Masculino,Asma Bronquial,2,2883.12
+MED-0313,39,Femenino,Hipertensión Esencial,2,4499.93
+MED-0314,86,Femenino,Hipertensión Esencial,8,4768.6
+MED-0315,49,Femenino,Gastritis Crónica,6,2362.51
+MED-0316,77,Femenino,Diabetes Tipo 2,4,1848.06
+MED-0317,78,Femenino,Gastritis Crónica,12,1886.13
+MED-0318,77,Femenino,Diabetes Tipo 2,8,1040.79
+MED-0319,30,Femenino,Migraña,1,4251.54
+MED-0320,28,Masculino,Gastritis Crónica,10,2433.49
+MED-0321,24,Masculino,Hipertensión Esencial,8,2804.15
+MED-0322,67,Masculino,Diabetes Tipo 2,7,2371.63
+MED-0323,19,Femenino,Hipertensión Esencial,2,1888.29
+MED-0324,62,Masculino,Diabetes Tipo 2,4,3556.28
+MED-0325,64,Masculino,Gastritis Crónica,12,3336.23
+MED-0326,70,Masculino,Hipertensión Esencial,9,4322.95
+MED-0327,89,Masculino,Gastritis Crónica,12,4126.31
+MED-0328,65,Masculino,Asma Bronquial,9,3241.36
+MED-0329,50,Femenino,Diabetes Tipo 2,13,4385.07
+MED-0330,73,Femenino,Asma Bronquial,1,353.17
+MED-0331,68,Masculino,Gastritis Crónica,4,4112.02
+MED-0332,85,Masculino,Diabetes Tipo 2,10,2378.5
+MED-0333,66,Femenino,Diabetes Tipo 2,9,3333.32
+MED-0334,83,Femenino,Diabetes Tipo 2,3,4556.21
+MED-0335,29,Masculino,Asma Bronquial,5,2181.72
+MED-0336,66,Femenino,Diabetes Tipo 2,1,927.64
+MED-0337,54,Masculino,Diabetes Tipo 2,7,850.25
+MED-0338,45,Masculino,Diabetes Tipo 2,3,3033.75
+MED-0339,79,Masculino,Migraña,6,753.09
+MED-0340,62,Masculino,Diabetes Tipo 2,9,3946.59
+MED-0341,50,Femenino,Asma Bronquial,6,2912.04
+MED-0342,34,Masculino,Diabetes Tipo 2,14,710.25
+MED-0343,48,Masculino,Hipertensión Esencial,12,560.45
+MED-0344,42,Femenino,Migraña,1,3811.75
+MED-0345,46,Masculino,Asma Bronquial,13,3537.69
+MED-0346,42,Masculino,Asma Bronquial,6,2695.04
+MED-0347,66,Masculino,Gastritis Crónica,2,1666.46
+MED-0348,35,Femenino,Diabetes Tipo 2,9,4603.79
+MED-0349,61,Femenino,Asma Bronquial,6,3489.04
+MED-0350,67,Masculino,Hipertensión Esencial,6,3229.35
+MED-0351,29,Masculino,Hipertensión Esencial,12,2301.31
+MED-0352,27,Masculino,Diabetes Tipo 2,6,2865.15
+MED-0353,77,Masculino,Diabetes Tipo 2,10,3060.44
+MED-0354,18,Femenino,Asma Bronquial,3,4694.64
+MED-0355,54,Femenino,Asma Bronquial,2,1539.62
+MED-0356,42,Masculino,Gastritis Crónica,8,4483.91
+MED-0357,37,Masculino,Asma Bronquial,9,325.37
+MED-0358,30,Femenino,Asma Bronquial,9,1238.11
+MED-0359,30,Femenino,Migraña,8,1493.4
+MED-0360,18,Masculino,Gastritis Crónica,6,2342.27
+MED-0361,48,Masculino,Diabetes Tipo 2,14,4049.66
+MED-0362,29,Femenino,Asma Bronquial,13,3011.47
+MED-0363,89,Masculino,Gastritis Crónica,5,4723.07
+MED-0364,32,Masculino,Asma Bronquial,14,3075.5
+MED-0365,38,Femenino,Gastritis Crónica,6,920.21
+MED-0366,61,Femenino,Gastritis Crónica,4,2428.92
+MED-0367,63,Femenino,Hipertensión Esencial,6,2122.72
+MED-0368,59,Femenino,Diabetes Tipo 2,3,1043.91
+MED-0369,50,Masculino,Asma Bronquial,11,1171.58
+MED-0370,32,Masculino,Diabetes Tipo 2,12,271.83
+MED-0371,57,Masculino,Diabetes Tipo 2,4,255.26
+MED-0372,22,Masculino,Hipertensión Esencial,13,4988.55
+MED-0373,68,Masculino,Diabetes Tipo 2,14,4014.42
+MED-0374,89,Femenino,Diabetes Tipo 2,8,2832.06
+MED-0375,79,Masculino,Gastritis Crónica,4,2753.98
+MED-0376,30,Masculino,Diabetes Tipo 2,11,4391.43
+MED-0377,75,Femenino,Hipertensión Esencial,2,2413.06
+MED-0378,41,Masculino,Diabetes Tipo 2,7,3561.9
+MED-0379,40,Masculino,Diabetes Tipo 2,9,2227.26
+MED-0380,21,Masculino,Hipertensión Esencial,1,3471.98
+MED-0381,77,Masculino,Asma Bronquial,7,4121.27
+MED-0382,61,Femenino,Hipertensión Esencial,8,2467.63
+MED-0383,88,Femenino,Diabetes Tipo 2,1,4911.01
+MED-0384,32,Femenino,Hipertensión Esencial,10,2060.58
+MED-0385,38,Femenino,Gastritis Crónica,8,2993.06
+MED-0386,87,Femenino,Gastritis Crónica,7,1469.44
+MED-0387,72,Femenino,Hipertensión Esencial,12,878.55
+MED-0388,66,Masculino,Migraña,12,2713.14
+MED-0389,86,Femenino,Asma Bronquial,8,215.35
+MED-0390,47,Masculino,Gastritis Crónica,11,686.21
+MED-0391,81,Femenino,Gastritis Crónica,9,4857.51
+MED-0392,32,Femenino,Migraña,7,1317.32
+MED-0393,27,Masculino,Gastritis Crónica,2,4835.1
+MED-0394,51,Femenino,Asma Bronquial,6,2429.09
+MED-0395,35,Femenino,Diabetes Tipo 2,4,3352.45
+MED-0396,48,Femenino,Migraña,10,2035.53
+MED-0397,78,Femenino,Migraña,4,788.03
+MED-0398,36,Femenino,Gastritis Crónica,6,4925.15
+MED-0399,46,Masculino,Hipertensión Esencial,6,954.93
+MED-0400,45,Femenino,Asma Bronquial,12,3360.65
+MED-0401,89,Masculino,Asma Bronquial,12,1598.22
+MED-0402,22,Femenino,Hipertensión Esencial,3,2506.78
+MED-0403,69,Masculino,Migraña,11,631.19
+MED-0404,30,Masculino,Migraña,13,3420.44
+MED-0405,34,Masculino,Gastritis Crónica,6,3913.73
+MED-0406,75,Masculino,Hipertensión Esencial,14,3115.82
+MED-0407,81,Femenino,Diabetes Tipo 2,13,1751.96
+MED-0408,30,Masculino,Gastritis Crónica,3,868.17
+MED-0409,89,Masculino,Asma Bronquial,14,1054.26
+MED-0410,75,Femenino,Migraña,5,895.77
+MED-0411,38,Femenino,Asma Bronquial,13,1516.95
+MED-0412,76,Masculino,Diabetes Tipo 2,9,2660.52
+MED-0413,28,Masculino,Diabetes Tipo 2,7,1971.01
+MED-0414,36,Femenino,Migraña,5,3080.7
+MED-0415,49,Femenino,Gastritis Crónica,14,2067.81
+MED-0416,26,Femenino,Asma Bronquial,6,701.43
+MED-0417,70,Masculino,Diabetes Tipo 2,3,1843.28
+MED-0418,47,Femenino,Migraña,2,3037.42
+MED-0419,53,Masculino,Asma Bronquial,9,3301.32
+MED-0420,31,Femenino,Asma Bronquial,1,1489.93
+MED-0421,44,Femenino,Migraña,12,277.51
+MED-0422,36,Masculino,Gastritis Crónica,8,1781.13
+MED-0423,29,Masculino,Asma Bronquial,5,2090.3
+MED-0424,30,Masculino,Gastritis Crónica,6,790.13
+MED-0425,28,Femenino,Asma Bronquial,11,2026.12
+MED-0426,18,Femenino,Diabetes Tipo 2,6,2286.08
+MED-0427,56,Femenino,Hipertensión Esencial,3,197.85
+MED-0428,38,Masculino,Diabetes Tipo 2,5,4177.9
+MED-0429,50,Masculino,Diabetes Tipo 2,12,514.78
+MED-0430,18,Femenino,Hipertensión Esencial,12,1452.55
+MED-0431,79,Femenino,Hipertensión Esencial,12,3232.78
+MED-0432,74,Masculino,Gastritis Crónica,8,1742.29
+MED-0433,55,Masculino,Gastritis Crónica,9,3811.19
+MED-0434,42,Masculino,Hipertensión Esencial,12,4680.2
+MED-0435,46,Masculino,Gastritis Crónica,6,2504.71
+MED-0436,55,Femenino,Migraña,3,4051.66
+MED-0437,62,Masculino,Asma Bronquial,6,3542.05
+MED-0438,80,Femenino,Hipertensión Esencial,14,2255.57
+MED-0439,79,Masculino,Gastritis Crónica,8,428.7
+MED-0440,37,Masculino,Gastritis Crónica,5,1747.4
+MED-0441,74,Femenino,Asma Bronquial,4,2779.95
+MED-0442,88,Femenino,Diabetes Tipo 2,8,998.68
+MED-0443,82,Femenino,Asma Bronquial,6,694.87
+MED-0444,37,Masculino,Asma Bronquial,7,543.54
+MED-0445,29,Femenino,Gastritis Crónica,9,1058.62
+MED-0446,61,Femenino,Migraña,5,3043.75
+MED-0447,45,Femenino,Diabetes Tipo 2,4,3210.04
+MED-0448,40,Masculino,Diabetes Tipo 2,1,1004.39
+MED-0449,48,Femenino,Asma Bronquial,10,3432.74
+MED-0450,66,Masculino,Asma Bronquial,3,3178.62
+MED-0451,22,Masculino,Migraña,4,1894.03
+MED-0452,29,Femenino,Asma Bronquial,11,3110.09
+MED-0453,70,Femenino,Diabetes Tipo 2,3,3148.66
+MED-0454,86,Femenino,Diabetes Tipo 2,9,1212.03
+MED-0455,62,Femenino,Diabetes Tipo 2,9,3838.9
+MED-0456,74,Femenino,Gastritis Crónica,4,2491.34
+MED-0457,52,Femenino,Gastritis Crónica,13,3031.39
+MED-0458,26,Masculino,Diabetes Tipo 2,13,4058.66
+MED-0459,24,Masculino,Asma Bronquial,8,2952.23
+MED-0460,86,Femenino,Hipertensión Esencial,13,4380.68
+MED-0461,71,Masculino,Migraña,11,3443.28
+MED-0462,63,Femenino,Gastritis Crónica,13,2718.15
+MED-0463,55,Masculino,Asma Bronquial,13,3356.81
+MED-0464,60,Femenino,Gastritis Crónica,4,277.86
+MED-0465,50,Masculino,Hipertensión Esencial,5,2651.6
+MED-0466,43,Femenino,Diabetes Tipo 2,11,2375.23
+MED-0467,77,Femenino,Asma Bronquial,2,4262.77
+MED-0468,26,Masculino,Hipertensión Esencial,13,4028.2
+MED-0469,80,Masculino,Gastritis Crónica,12,3289.61
+MED-0470,85,Masculino,Gastritis Crónica,2,4388.06
+MED-0471,40,Masculino,Gastritis Crónica,1,2288.88
+MED-0472,53,Masculino,Gastritis Crónica,9,3343.23
+MED-0473,37,Masculino,Hipertensión Esencial,14,4158.06
+MED-0474,80,Femenino,Asma Bronquial,1,2020.13
+MED-0475,22,Masculino,Diabetes Tipo 2,6,2305.29
+MED-0476,50,Femenino,Gastritis Crónica,8,4778.13
+MED-0477,82,Masculino,Gastritis Crónica,2,1577.93
+MED-0478,49,Masculino,Gastritis Crónica,7,3456.08
+MED-0479,50,Femenino,Gastritis Crónica,13,3711.41
+MED-0480,64,Masculino,Hipertensión Esencial,9,249.47
+MED-0481,58,Masculino,Gastritis Crónica,2,2311.12
+MED-0482,39,Masculino,Asma Bronquial,9,2513.26
+MED-0483,67,Masculino,Gastritis Crónica,12,708.52
+MED-0484,22,Masculino,Hipertensión Esencial,1,1924.76
+MED-0485,61,Masculino,Asma Bronquial,7,395.61
+MED-0486,47,Masculino,Diabetes Tipo 2,3,4718.85
+MED-0487,32,Femenino,Hipertensión Esencial,8,893.13
+MED-0488,56,Masculino,Migraña,10,1070.98
+MED-0489,52,Femenino,Diabetes Tipo 2,10,2979.04
+MED-0490,71,Femenino,Gastritis Crónica,1,3254.65
+MED-0491,47,Femenino,Asma Bronquial,9,3138.71
+MED-0492,27,Femenino,Asma Bronquial,13,4720.43
+MED-0493,47,Masculino,Migraña,3,2385.48
+MED-0494,85,Masculino,Gastritis Crónica,9,4973.35
+MED-0495,37,Masculino,Asma Bronquial,13,2323.98
+MED-0496,83,Femenino,Gastritis Crónica,8,1880.27
+MED-0497,76,Femenino,Migraña,1,491.73
+MED-0498,35,Femenino,Gastritis Crónica,7,1133.6
+MED-0499,75,Femenino,Gastritis Crónica,8,1466.43
+MED-0500,80,Masculino,Gastritis Crónica,13,2703.39
+MED-0501,46,Femenino,Hipertensión Esencial,12,4554.73
+MED-0502,23,Femenino,Gastritis Crónica,12,2337.63
+MED-0503,73,Femenino,Hipertensión Esencial,11,3641.95
+MED-0504,76,Femenino,Diabetes Tipo 2,1,2045.97
+MED-0505,75,Masculino,Hipertensión Esencial,13,4520.14
+MED-0506,24,Femenino,Gastritis Crónica,6,414.79
+MED-0507,78,Masculino,Diabetes Tipo 2,6,4773.39
+MED-0508,22,Femenino,Gastritis Crónica,9,4279.02
+MED-0509,77,Masculino,Gastritis Crónica,11,192.77
+MED-0510,40,Femenino,Diabetes Tipo 2,4,1206.53
+MED-0511,72,Masculino,Migraña,1,281.83
+MED-0512,29,Masculino,Asma Bronquial,7,2462.39
+MED-0513,40,Femenino,Migraña,14,2904.96
+MED-0514,49,Femenino,Diabetes Tipo 2,7,3004.38
+MED-0515,83,Masculino,Migraña,6,1233.87
+MED-0516,83,Femenino,Diabetes Tipo 2,4,2667.24
+MED-0517,23,Masculino,Asma Bronquial,3,4286.3
+MED-0518,45,Masculino,Diabetes Tipo 2,11,2565.06
+MED-0519,56,Femenino,Gastritis Crónica,12,4685.65
+MED-0520,32,Masculino,Migraña,13,4243.66
+MED-0521,32,Masculino,Asma Bronquial,14,3519.94
+MED-0522,83,Femenino,Hipertensión Esencial,1,1300.64
+MED-0523,66,Masculino,Asma Bronquial,3,1469.26
+MED-0524,71,Femenino,Gastritis Crónica,14,3793.02
+MED-0525,26,Femenino,Gastritis Crónica,3,2755.96
+MED-0526,32,Femenino,Diabetes Tipo 2,10,504.55
+MED-0527,41,Femenino,Diabetes Tipo 2,4,580.62
+MED-0528,77,Femenino,Diabetes Tipo 2,6,2811.75
+MED-0529,49,Masculino,Hipertensión Esencial,5,4133.02
+MED-0530,75,Femenino,Diabetes Tipo 2,9,3461.05
+MED-0531,19,Masculino,Asma Bronquial,13,1503.94
+MED-0532,31,Masculino,Gastritis Crónica,11,2073.59
+MED-0533,73,Masculino,Gastritis Crónica,2,2293.22
+MED-0534,31,Masculino,Migraña,2,4804.16
+MED-0535,57,Masculino,Hipertensión Esencial,5,753.77
+MED-0536,82,Masculino,Asma Bronquial,3,2401.02
+MED-0537,58,Masculino,Migraña,6,1057.99
+MED-0538,23,Femenino,Asma Bronquial,7,3987.41
+MED-0539,81,Femenino,Asma Bronquial,4,3472.93
+MED-0540,70,Masculino,Diabetes Tipo 2,5,963.79
+MED-0541,58,Masculino,Diabetes Tipo 2,1,4965.51
+MED-0542,87,Femenino,Asma Bronquial,12,4365.53
+MED-0543,72,Femenino,Gastritis Crónica,7,2040.19
+MED-0544,88,Masculino,Gastritis Crónica,8,1594.93
+MED-0545,81,Masculino,Gastritis Crónica,9,903.11
+MED-0546,60,Femenino,Diabetes Tipo 2,14,2399.96
+MED-0547,57,Masculino,Diabetes Tipo 2,5,2429.46
+MED-0548,73,Femenino,Hipertensión Esencial,1,3656.35
+MED-0549,43,Masculino,Gastritis Crónica,5,1169.48
+MED-0550,88,Masculino,Diabetes Tipo 2,12,558.33
+MED-0551,73,Femenino,Diabetes Tipo 2,14,378.86
+MED-0552,56,Masculino,Migraña,3,2574.58
+MED-0553,83,Femenino,Asma Bronquial,8,1228.04
+MED-0554,61,Masculino,Asma Bronquial,2,3645.32
+MED-0555,26,Masculino,Diabetes Tipo 2,12,2031.84
+MED-0556,66,Masculino,Gastritis Crónica,2,3966.15
+MED-0557,58,Femenino,Hipertensión Esencial,12,1918.86
+MED-0558,56,Masculino,Gastritis Crónica,11,3091.69
+MED-0559,79,Femenino,Hipertensión Esencial,5,2481.6
+MED-0560,74,Masculino,Asma Bronquial,10,3667.73
+MED-0561,84,Femenino,Hipertensión Esencial,14,3369.6
+MED-0562,86,Masculino,Hipertensión Esencial,9,3620.66
+MED-0563,37,Femenino,Diabetes Tipo 2,4,4480.21
+MED-0564,21,Masculino,Migraña,4,173.52
+MED-0565,54,Femenino,Gastritis Crónica,11,445.86
+MED-0566,60,Masculino,Asma Bronquial,14,4490.86
+MED-0567,77,Masculino,Gastritis Crónica,7,1189.75
+MED-0568,69,Femenino,Hipertensión Esencial,4,1067.51
+MED-0569,83,Femenino,Diabetes Tipo 2,7,4179.63
+MED-0570,41,Masculino,Hipertensión Esencial,10,1737.55
+MED-0571,32,Masculino,Diabetes Tipo 2,6,1967.94
+MED-0572,30,Masculino,Diabetes Tipo 2,12,3717.22
+MED-0573,83,Masculino,Asma Bronquial,7,4530.13
+MED-0574,48,Masculino,Migraña,3,601.97
+MED-0575,22,Femenino,Diabetes Tipo 2,3,410.08
+MED-0576,20,Femenino,Hipertensión Esencial,3,2349.29
+MED-0577,57,Masculino,Diabetes Tipo 2,5,4067.34
+MED-0578,86,Femenino,Hipertensión Esencial,12,1111.67
+MED-0579,69,Femenino,Diabetes Tipo 2,6,545.14
+MED-0580,36,Masculino,Migraña,14,3963.4
+MED-0581,79,Masculino,Hipertensión Esencial,7,3013.73
+MED-0582,56,Femenino,Gastritis Crónica,8,2637.75
+MED-0583,50,Femenino,Hipertensión Esencial,1,3501.13
+MED-0584,87,Femenino,Gastritis Crónica,7,2879.51
+MED-0585,26,Masculino,Gastritis Crónica,6,3638.76
+MED-0586,36,Femenino,Gastritis Crónica,3,1308.71
+MED-0587,62,Femenino,Migraña,5,4412.96
+MED-0588,43,Masculino,Asma Bronquial,9,3069.34
+MED-0589,25,Masculino,Diabetes Tipo 2,10,3541.24
+MED-0590,51,Femenino,Gastritis Crónica,10,940.52
+MED-0591,74,Femenino,Migraña,9,713.64
+MED-0592,77,Masculino,Asma Bronquial,6,3110.93
+MED-0593,47,Masculino,Asma Bronquial,11,2585.72
+MED-0594,68,Masculino,Diabetes Tipo 2,1,2198.3
+MED-0595,31,Femenino,Hipertensión Esencial,11,1688.52
+MED-0596,24,Masculino,Diabetes Tipo 2,13,3532.09
+MED-0597,54,Masculino,Asma Bronquial,4,1969.67
+MED-0598,88,Femenino,Diabetes Tipo 2,2,4259.0
+MED-0599,19,Masculino,Gastritis Crónica,10,4466.57
+MED-0600,47,Femenino,Hipertensión Esencial,1,4651.53
+MED-0601,78,Masculino,Hipertensión Esencial,9,1184.27
+MED-0602,84,Masculino,Gastritis Crónica,7,4037.72
+MED-0603,48,Masculino,Migraña,7,4239.63
+MED-0604,55,Masculino,Asma Bronquial,11,4933.29
+MED-0605,59,Masculino,Migraña,13,204.89
+MED-0606,46,Masculino,Hipertensión Esencial,14,4945.24
+MED-0607,48,Femenino,Asma Bronquial,4,1195.25
+MED-0608,71,Femenino,Hipertensión Esencial,12,4251.3
+MED-0609,68,Masculino,Hipertensión Esencial,1,1433.74
+MED-0610,25,Femenino,Gastritis Crónica,13,1999.16
+MED-0611,64,Femenino,Gastritis Crónica,5,3181.43
+MED-0612,38,Femenino,Gastritis Crónica,3,2171.82
+MED-0613,40,Femenino,Gastritis Crónica,8,3592.73
+MED-0614,42,Masculino,Hipertensión Esencial,14,830.13
+MED-0615,70,Masculino,Gastritis Crónica,2,3039.96
+MED-0616,76,Masculino,Diabetes Tipo 2,10,1466.88
+MED-0617,28,Femenino,Hipertensión Esencial,8,4818.4
+MED-0618,86,Femenino,Gastritis Crónica,6,2306.0
+MED-0619,80,Masculino,Diabetes Tipo 2,4,1460.21
+MED-0620,40,Femenino,Hipertensión Esencial,6,2709.45
+MED-0621,82,Femenino,Diabetes Tipo 2,3,3004.07
+MED-0622,33,Femenino,Asma Bronquial,2,3354.94
+MED-0623,54,Masculino,Gastritis Crónica,13,1188.17
+MED-0624,65,Femenino,Diabetes Tipo 2,11,4678.28
+MED-0625,58,Masculino,Hipertensión Esencial,3,1376.06
+MED-0626,88,Femenino,Gastritis Crónica,13,1798.13
+MED-0627,75,Masculino,Asma Bronquial,6,2836.95
+MED-0628,56,Femenino,Migraña,9,3001.5
+MED-0629,26,Femenino,Diabetes Tipo 2,2,1768.35
+MED-0630,72,Femenino,Asma Bronquial,5,342.12
+MED-0631,59,Femenino,Diabetes Tipo 2,2,2618.75
+MED-0632,19,Masculino,Migraña,11,2976.51
+MED-0633,81,Femenino,Gastritis Crónica,3,1124.11
+MED-0634,72,Femenino,Hipertensión Esencial,2,4051.1
+MED-0635,67,Masculino,Asma Bronquial,12,1208.97
+MED-0636,42,Femenino,Gastritis Crónica,7,1000.51
+MED-0637,89,Femenino,Asma Bronquial,4,216.11
+MED-0638,68,Masculino,Hipertensión Esencial,13,2585.06
+MED-0639,56,Femenino,Diabetes Tipo 2,13,3060.62
+MED-0640,69,Masculino,Diabetes Tipo 2,8,1541.8
+MED-0641,48,Femenino,Hipertensión Esencial,12,2850.58
+MED-0642,76,Femenino,Hipertensión Esencial,9,3278.22
+MED-0643,53,Femenino,Migraña,6,2518.9
+MED-0644,58,Femenino,Asma Bronquial,9,3393.74
+MED-0645,68,Femenino,Gastritis Crónica,12,1736.91
+MED-0646,58,Femenino,Asma Bronquial,14,2170.22
+MED-0647,60,Femenino,Diabetes Tipo 2,12,3941.37
+MED-0648,22,Masculino,Hipertensión Esencial,13,594.33
+MED-0649,88,Femenino,Hipertensión Esencial,11,2092.82
+MED-0650,18,Masculino,Asma Bronquial,13,409.5
+MED-0651,48,Femenino,Hipertensión Esencial,5,3878.48
+MED-0652,68,Femenino,Diabetes Tipo 2,4,2987.74
+MED-0653,46,Masculino,Diabetes Tipo 2,2,1995.58
+MED-0654,63,Femenino,Diabetes Tipo 2,3,3680.9
+MED-0655,29,Masculino,Asma Bronquial,4,1670.63
+MED-0656,26,Masculino,Diabetes Tipo 2,2,2974.66
+MED-0657,59,Femenino,Migraña,14,4029.4
+MED-0658,72,Masculino,Diabetes Tipo 2,14,3811.33
+MED-0659,48,Masculino,Diabetes Tipo 2,3,2974.82
+MED-0660,89,Masculino,Migraña,1,4192.82
+MED-0661,76,Femenino,Gastritis Crónica,12,3370.09
+MED-0662,72,Masculino,Asma Bronquial,11,2848.75
+MED-0663,60,Masculino,Hipertensión Esencial,10,2237.49
+MED-0664,56,Masculino,Gastritis Crónica,10,4050.57
+MED-0665,74,Femenino,Asma Bronquial,5,1655.99
+MED-0666,21,Masculino,Hipertensión Esencial,3,2021.52
+MED-0667,49,Femenino,Gastritis Crónica,6,508.47
+MED-0668,52,Masculino,Migraña,1,4592.79
+MED-0669,54,Femenino,Asma Bronquial,3,3573.37
+MED-0670,54,Femenino,Asma Bronquial,9,938.35
+MED-0671,39,Femenino,Gastritis Crónica,6,681.01
+MED-0672,82,Femenino,Gastritis Crónica,8,1617.88
+MED-0673,44,Femenino,Asma Bronquial,9,1791.49
+MED-0674,34,Femenino,Asma Bronquial,1,1386.66
+MED-0675,86,Femenino,Gastritis Crónica,8,1573.24
+MED-0676,71,Femenino,Hipertensión Esencial,8,1689.79
+MED-0677,86,Femenino,Migraña,13,3537.12
+MED-0678,67,Masculino,Hipertensión Esencial,9,3478.43
+MED-0679,75,Femenino,Asma Bronquial,2,501.36
+MED-0680,43,Masculino,Diabetes Tipo 2,4,992.68
+MED-0681,83,Masculino,Migraña,10,2446.1
+MED-0682,76,Femenino,Gastritis Crónica,11,4917.96
+MED-0683,23,Femenino,Diabetes Tipo 2,6,2321.5
+MED-0684,25,Femenino,Migraña,1,431.1
+MED-0685,47,Masculino,Asma Bronquial,1,4300.46
+MED-0686,71,Masculino,Asma Bronquial,10,4916.79
+MED-0687,69,Masculino,Diabetes Tipo 2,2,4627.03
+MED-0688,78,Masculino,Asma Bronquial,10,3215.04
+MED-0689,61,Femenino,Gastritis Crónica,9,2039.82
+MED-0690,37,Masculino,Asma Bronquial,8,3146.11
+MED-0691,25,Femenino,Hipertensión Esencial,5,3257.11
+MED-0692,28,Masculino,Asma Bronquial,2,454.85
+MED-0693,65,Masculino,Hipertensión Esencial,2,4735.87
+MED-0694,37,Femenino,Asma Bronquial,2,2546.26
+MED-0695,19,Masculino,Gastritis Crónica,10,246.19
+MED-0696,63,Femenino,Diabetes Tipo 2,4,290.7
+MED-0697,47,Femenino,Gastritis Crónica,12,1653.13
+MED-0698,39,Masculino,Asma Bronquial,10,3272.68
+MED-0699,50,Masculino,Migraña,2,2346.98
+MED-0700,89,Femenino,Asma Bronquial,5,2164.81
+MED-0701,53,Masculino,Gastritis Crónica,7,2276.24
+MED-0702,78,Femenino,Asma Bronquial,13,2422.18
+MED-0703,58,Femenino,Migraña,3,2529.23
+MED-0704,57,Masculino,Gastritis Crónica,14,3989.88
+MED-0705,81,Masculino,Gastritis Crónica,4,4825.07
+MED-0706,56,Femenino,Diabetes Tipo 2,13,1711.43
+MED-0707,86,Masculino,Hipertensión Esencial,8,3967.04
+MED-0708,66,Masculino,Asma Bronquial,1,2078.29
+MED-0709,21,Masculino,Hipertensión Esencial,5,3491.16
+MED-0710,32,Femenino,Diabetes Tipo 2,9,2707.2
+MED-0711,86,Masculino,Hipertensión Esencial,12,4939.92
+MED-0712,55,Masculino,Asma Bronquial,4,529.03
+MED-0713,51,Femenino,Gastritis Crónica,12,3638.38
+MED-0714,67,Femenino,Asma Bronquial,14,1154.19
+MED-0715,38,Masculino,Asma Bronquial,4,2874.67
+MED-0716,63,Femenino,Hipertensión Esencial,10,2702.73
+MED-0717,25,Masculino,Diabetes Tipo 2,13,3071.81
+MED-0718,23,Masculino,Gastritis Crónica,6,3735.16
+MED-0719,30,Femenino,Asma Bronquial,6,1094.28
+MED-0720,33,Masculino,Asma Bronquial,12,4581.3
+MED-0721,86,Masculino,Asma Bronquial,4,1119.92
+MED-0722,20,Masculino,Asma Bronquial,4,1605.35
+MED-0723,78,Masculino,Gastritis Crónica,4,3515.0
+MED-0724,73,Femenino,Diabetes Tipo 2,1,4068.81
+MED-0725,85,Masculino,Hipertensión Esencial,1,2741.71
+MED-0726,39,Masculino,Diabetes Tipo 2,12,1778.37
+MED-0727,62,Femenino,Migraña,9,2981.75
+MED-0728,86,Femenino,Diabetes Tipo 2,6,402.01
+MED-0729,40,Femenino,Hipertensión Esencial,2,749.76
+MED-0730,72,Femenino,Diabetes Tipo 2,12,486.73
+MED-0731,81,Femenino,Gastritis Crónica,13,3235.11
+MED-0732,21,Masculino,Diabetes Tipo 2,2,694.06
+MED-0733,55,Masculino,Asma Bronquial,13,578.39
+MED-0734,85,Masculino,Asma Bronquial,5,4658.61
+MED-0735,79,Masculino,Diabetes Tipo 2,3,4831.64
+MED-0736,45,Masculino,Hipertensión Esencial,1,4853.55
+MED-0737,66,Femenino,Gastritis Crónica,13,4474.53
+MED-0738,28,Masculino,Diabetes Tipo 2,13,4595.8
+MED-0739,20,Femenino,Hipertensión Esencial,14,2744.27
+MED-0740,29,Femenino,Diabetes Tipo 2,4,684.51
+MED-0741,61,Masculino,Asma Bronquial,10,4254.78
+MED-0742,51,Masculino,Diabetes Tipo 2,13,1540.63
+MED-0743,49,Femenino,Asma Bronquial,12,1408.04
+MED-0744,59,Femenino,Gastritis Crónica,2,578.6
+MED-0745,24,Femenino,Migraña,12,3426.18
+MED-0746,87,Masculino,Gastritis Crónica,13,3760.91
+MED-0747,56,Femenino,Diabetes Tipo 2,7,820.53
+MED-0748,23,Masculino,Asma Bronquial,10,2963.85
+MED-0749,40,Masculino,Diabetes Tipo 2,14,2532.51
+MED-0750,58,Femenino,Gastritis Crónica,11,2132.77
+MED-0751,53,Masculino,Asma Bronquial,11,4956.43
+MED-0752,66,Masculino,Hipertensión Esencial,9,2631.39
+MED-0753,51,Femenino,Gastritis Crónica,10,3482.53
+MED-0754,39,Femenino,Gastritis Crónica,1,4043.19
+MED-0755,60,Femenino,Hipertensión Esencial,4,3946.36
+MED-0756,53,Femenino,Gastritis Crónica,14,2273.52
+MED-0757,70,Masculino,Hipertensión Esencial,13,4632.38
+MED-0758,33,Femenino,Hipertensión Esencial,8,1213.51
+MED-0759,46,Masculino,Hipertensión Esencial,4,4315.45
+MED-0760,48,Femenino,Asma Bronquial,7,1527.83
+MED-0761,25,Masculino,Diabetes Tipo 2,5,2410.17
+MED-0762,52,Masculino,Gastritis Crónica,12,3518.66
+MED-0763,46,Femenino,Asma Bronquial,7,3136.94
+MED-0764,54,Femenino,Hipertensión Esencial,3,2431.7
+MED-0765,54,Masculino,Gastritis Crónica,13,4249.63
+MED-0766,45,Femenino,Gastritis Crónica,12,241.03
+MED-0767,70,Masculino,Asma Bronquial,5,2446.36
+MED-0768,28,Femenino,Hipertensión Esencial,7,1846.81
+MED-0769,82,Femenino,Diabetes Tipo 2,7,630.01
+MED-0770,59,Femenino,Hipertensión Esencial,5,4210.83
+MED-0771,55,Femenino,Migraña,9,1316.25
+MED-0772,35,Femenino,Diabetes Tipo 2,11,1601.1
+MED-0773,26,Femenino,Hipertensión Esencial,9,2113.87
+MED-0774,57,Masculino,Hipertensión Esencial,8,1514.24
+MED-0775,83,Femenino,Hipertensión Esencial,8,3497.49
+MED-0776,26,Masculino,Gastritis Crónica,9,187.46
+MED-0777,63,Masculino,Hipertensión Esencial,3,1285.37
+MED-0778,85,Femenino,Gastritis Crónica,5,2605.85
+MED-0779,49,Masculino,Hipertensión Esencial,8,2034.45
+MED-0780,76,Femenino,Hipertensión Esencial,5,2254.71
+MED-0781,35,Femenino,Migraña,9,3156.63
+MED-0782,21,Masculino,Migraña,9,2295.76
+MED-0783,85,Femenino,Asma Bronquial,4,3891.31
+MED-0784,28,Femenino,Gastritis Crónica,14,3129.92
+MED-0785,69,Masculino,Diabetes Tipo 2,11,4847.36
+MED-0786,51,Masculino,Diabetes Tipo 2,14,4391.04
+MED-0787,74,Masculino,Gastritis Crónica,1,3632.82
+MED-0788,76,Femenino,Gastritis Crónica,9,2504.22
+MED-0789,20,Femenino,Migraña,5,4855.25
+MED-0790,39,Masculino,Hipertensión Esencial,14,3478.76
+MED-0791,75,Femenino,Migraña,2,4571.68
+MED-0792,51,Femenino,Migraña,12,755.73
+MED-0793,84,Femenino,Gastritis Crónica,3,4667.94
+MED-0794,21,Masculino,Diabetes Tipo 2,2,3095.82
+MED-0795,67,Masculino,Asma Bronquial,10,1341.15
+MED-0796,71,Femenino,Migraña,12,212.49
+MED-0797,31,Masculino,Hipertensión Esencial,6,1453.78
+MED-0798,22,Femenino,Asma Bronquial,12,4100.17
+MED-0799,76,Femenino,Diabetes Tipo 2,14,1896.63
+MED-0800,22,Femenino,Migraña,14,2422.54
+MED-0801,52,Femenino,Hipertensión Esencial,9,1033.37
+MED-0802,33,Femenino,Hipertensión Esencial,6,4412.64
+MED-0803,33,Masculino,Diabetes Tipo 2,14,4179.74
+MED-0804,80,Masculino,Migraña,14,3635.3
+MED-0805,63,Masculino,Asma Bronquial,12,958.29
+MED-0806,41,Masculino,Hipertensión Esencial,8,4169.49
+MED-0807,85,Femenino,Asma Bronquial,8,469.54
+MED-0808,46,Masculino,Hipertensión Esencial,12,369.11
+MED-0809,29,Masculino,Hipertensión Esencial,11,2132.28
+MED-0810,71,Femenino,Gastritis Crónica,5,4321.36
+MED-0811,74,Masculino,Diabetes Tipo 2,9,264.54
+MED-0812,28,Masculino,Hipertensión Esencial,6,535.95
+MED-0813,40,Masculino,Gastritis Crónica,1,4375.45
+MED-0814,84,Femenino,Asma Bronquial,3,3131.73
+MED-0815,56,Masculino,Hipertensión Esencial,3,2239.44
+MED-0816,31,Femenino,Hipertensión Esencial,7,4399.82
+MED-0817,56,Masculino,Asma Bronquial,4,3867.29
+MED-0818,80,Masculino,Asma Bronquial,7,3325.24
+MED-0819,19,Masculino,Migraña,6,3738.63
+MED-0820,79,Masculino,Hipertensión Esencial,7,3313.32
+MED-0821,75,Masculino,Hipertensión Esencial,11,1118.6
+MED-0822,39,Masculino,Diabetes Tipo 2,5,4264.44
+MED-0823,51,Femenino,Asma Bronquial,12,2456.3
+MED-0824,45,Femenino,Asma Bronquial,4,1756.3
+MED-0825,37,Masculino,Diabetes Tipo 2,2,3682.41
+MED-0826,40,Femenino,Asma Bronquial,1,1730.13
+MED-0827,38,Femenino,Gastritis Crónica,14,416.38
+MED-0828,72,Masculino,Diabetes Tipo 2,3,4867.17
+MED-0829,60,Femenino,Gastritis Crónica,9,4156.0
+MED-0830,37,Femenino,Diabetes Tipo 2,12,4814.55
+MED-0831,88,Femenino,Diabetes Tipo 2,6,2240.96
+MED-0832,26,Femenino,Migraña,4,4401.62
+MED-0833,54,Masculino,Diabetes Tipo 2,3,2621.7
+MED-0834,89,Femenino,Gastritis Crónica,1,1883.81
+MED-0835,30,Femenino,Diabetes Tipo 2,7,2696.84
+MED-0836,50,Masculino,Diabetes Tipo 2,7,877.55
+MED-0837,54,Femenino,Asma Bronquial,14,3540.86
+MED-0838,29,Femenino,Asma Bronquial,14,1685.73
+MED-0839,29,Femenino,Diabetes Tipo 2,12,3157.05
+MED-0840,44,Femenino,Gastritis Crónica,8,3744.65
+MED-0841,54,Masculino,Diabetes Tipo 2,11,4306.5
+MED-0842,65,Masculino,Gastritis Crónica,6,2040.34
+MED-0843,59,Masculino,Diabetes Tipo 2,8,1391.49
+MED-0844,72,Femenino,Diabetes Tipo 2,14,3590.26
+MED-0845,31,Femenino,Hipertensión Esencial,14,2191.89
+MED-0846,83,Masculino,Migraña,2,1479.81
+MED-0847,76,Femenino,Hipertensión Esencial,14,4667.51
+MED-0848,31,Masculino,Diabetes Tipo 2,3,2788.64
+MED-0849,61,Masculino,Asma Bronquial,1,591.33
+MED-0850,40,Femenino,Gastritis Crónica,11,2983.69
+MED-0851,39,Femenino,Gastritis Crónica,8,4194.69
+MED-0852,86,Femenino,Gastritis Crónica,8,248.43
+MED-0853,18,Masculino,Hipertensión Esencial,14,1849.52
+MED-0854,26,Femenino,Asma Bronquial,14,3112.48
+MED-0855,78,Masculino,Migraña,2,1095.98
+MED-0856,72,Femenino,Diabetes Tipo 2,14,4046.11
+MED-0857,26,Femenino,Gastritis Crónica,6,4148.03
+MED-0858,24,Masculino,Migraña,5,1125.33
+MED-0859,21,Femenino,Diabetes Tipo 2,9,250.79
+MED-0860,87,Masculino,Asma Bronquial,4,1818.95
+MED-0861,31,Masculino,Asma Bronquial,5,4484.62
+MED-0862,20,Femenino,Gastritis Crónica,13,1338.01
+MED-0863,83,Femenino,Diabetes Tipo 2,1,4186.39
+MED-0864,22,Masculino,Hipertensión Esencial,7,4637.61
+MED-0865,64,Masculino,Diabetes Tipo 2,9,464.81
+MED-0866,54,Femenino,Gastritis Crónica,9,2511.15
+MED-0867,41,Masculino,Asma Bronquial,10,579.12
+MED-0868,21,Masculino,Hipertensión Esencial,6,1814.39
+MED-0869,43,Femenino,Asma Bronquial,6,3980.37
+MED-0870,38,Masculino,Asma Bronquial,8,2518.26
+MED-0871,80,Masculino,Hipertensión Esencial,5,2820.7
+MED-0872,34,Masculino,Asma Bronquial,3,200.4
+MED-0873,40,Femenino,Gastritis Crónica,13,1351.65
+MED-0874,24,Masculino,Diabetes Tipo 2,5,4178.35
+MED-0875,26,Femenino,Gastritis Crónica,7,3364.39
+MED-0876,88,Masculino,Asma Bronquial,5,1179.55
+MED-0877,44,Femenino,Hipertensión Esencial,2,4479.24
+MED-0878,47,Femenino,Diabetes Tipo 2,14,1063.68
+MED-0879,52,Femenino,Diabetes Tipo 2,6,4652.61
+MED-0880,39,Femenino,Hipertensión Esencial,4,955.49
+MED-0881,89,Masculino,Asma Bronquial,10,2097.46
+MED-0882,20,Femenino,Gastritis Crónica,12,914.07
+MED-0883,41,Masculino,Hipertensión Esencial,7,1170.81
+MED-0884,59,Femenino,Hipertensión Esencial,13,1588.2
+MED-0885,55,Masculino,Diabetes Tipo 2,14,1884.97
+MED-0886,80,Masculino,Gastritis Crónica,13,1915.1
+MED-0887,43,Masculino,Diabetes Tipo 2,6,765.97
+MED-0888,63,Femenino,Asma Bronquial,1,2166.47
+MED-0889,30,Femenino,Hipertensión Esencial,10,1316.38
+MED-0890,88,Masculino,Hipertensión Esencial,10,570.84
+MED-0891,45,Masculino,Hipertensión Esencial,9,4435.1
+MED-0892,80,Masculino,Diabetes Tipo 2,7,3894.42
+MED-0893,77,Femenino,Hipertensión Esencial,8,2165.05
+MED-0894,51,Masculino,Diabetes Tipo 2,7,1749.69
+MED-0895,29,Femenino,Asma Bronquial,3,291.3
+MED-0896,28,Masculino,Diabetes Tipo 2,3,4529.05
+MED-0897,32,Femenino,Gastritis Crónica,8,3846.18
+MED-0898,62,Femenino,Diabetes Tipo 2,2,4813.87
+MED-0899,54,Femenino,Hipertensión Esencial,8,2431.62
+MED-0900,24,Masculino,Asma Bronquial,10,4736.29
+MED-0901,65,Masculino,Hipertensión Esencial,10,3925.44
+MED-0902,35,Masculino,Asma Bronquial,7,907.11
+MED-0903,48,Masculino,Gastritis Crónica,3,2319.32
+MED-0904,63,Masculino,Hipertensión Esencial,1,756.62
+MED-0905,39,Femenino,Diabetes Tipo 2,9,2415.18
+MED-0906,62,Femenino,Migraña,12,3889.35
+MED-0907,20,Femenino,Diabetes Tipo 2,14,1508.91
+MED-0908,21,Femenino,Asma Bronquial,3,864.29
+MED-0909,52,Femenino,Diabetes Tipo 2,1,4838.93
+MED-0910,62,Masculino,Gastritis Crónica,11,4716.32
+MED-0911,25,Femenino,Gastritis Crónica,14,788.27
+MED-0912,68,Masculino,Hipertensión Esencial,9,740.64
+MED-0913,33,Femenino,Asma Bronquial,10,3615.22
+MED-0914,28,Femenino,Hipertensión Esencial,10,1334.38
+MED-0915,53,Femenino,Hipertensión Esencial,10,2291.04
+MED-0916,81,Masculino,Diabetes Tipo 2,10,1934.07
+MED-0917,59,Femenino,Gastritis Crónica,4,328.71
+MED-0918,61,Masculino,Migraña,7,4156.43
+MED-0919,76,Femenino,Hipertensión Esencial,4,2691.94
+MED-0920,38,Femenino,Asma Bronquial,11,3153.91
+MED-0921,25,Femenino,Hipertensión Esencial,2,938.95
+MED-0922,71,Masculino,Asma Bronquial,11,3480.95
+MED-0923,31,Femenino,Migraña,9,298.48
+MED-0924,38,Masculino,Diabetes Tipo 2,13,3554.3
+MED-0925,30,Masculino,Asma Bronquial,1,1246.18
+MED-0926,41,Masculino,Diabetes Tipo 2,5,2251.66
+MED-0927,49,Masculino,Migraña,11,2111.85
+MED-0928,25,Femenino,Gastritis Crónica,2,459.15
+MED-0929,30,Femenino,Gastritis Crónica,6,1566.89
+MED-0930,31,Masculino,Hipertensión Esencial,12,1789.47
+MED-0931,52,Femenino,Hipertensión Esencial,12,4421.11
+MED-0932,46,Femenino,Gastritis Crónica,12,3158.39
+MED-0933,44,Femenino,Asma Bronquial,4,2595.18
+MED-0934,49,Masculino,Hipertensión Esencial,6,1662.59
+MED-0935,41,Masculino,Asma Bronquial,11,1424.12
+MED-0936,81,Masculino,Hipertensión Esencial,13,3898.87
+MED-0937,62,Masculino,Hipertensión Esencial,6,2746.88
+MED-0938,19,Masculino,Asma Bronquial,7,2561.45
+MED-0939,76,Masculino,Diabetes Tipo 2,13,2414.87
+MED-0940,24,Femenino,Diabetes Tipo 2,4,1434.73
+MED-0941,70,Masculino,Gastritis Crónica,9,817.66
+MED-0942,40,Masculino,Diabetes Tipo 2,4,226.63
+MED-0943,86,Masculino,Asma Bronquial,12,1741.68
+MED-0944,83,Masculino,Diabetes Tipo 2,1,2324.92
+MED-0945,68,Masculino,Diabetes Tipo 2,10,466.41
+MED-0946,66,Masculino,Diabetes Tipo 2,1,2051.62
+MED-0947,46,Masculino,Diabetes Tipo 2,2,4706.51
+MED-0948,76,Femenino,Asma Bronquial,3,2314.81
+MED-0949,48,Masculino,Hipertensión Esencial,6,407.97
+MED-0950,32,Femenino,Hipertensión Esencial,14,3827.38
+MED-0951,76,Femenino,Gastritis Crónica,3,2871.78
+MED-0952,59,Masculino,Asma Bronquial,10,1151.73
+MED-0953,55,Femenino,Hipertensión Esencial,2,1957.35
+MED-0954,35,Femenino,Hipertensión Esencial,13,3153.61
+MED-0955,41,Femenino,Gastritis Crónica,7,4470.44
+MED-0956,35,Masculino,Hipertensión Esencial,3,510.23
+MED-0957,37,Masculino,Diabetes Tipo 2,4,721.13
+MED-0958,70,Masculino,Diabetes Tipo 2,11,1107.45
+MED-0959,65,Femenino,Diabetes Tipo 2,5,3340.91
+MED-0960,40,Masculino,Gastritis Crónica,4,1333.1
+MED-0961,53,Masculino,Hipertensión Esencial,14,858.74
+MED-0962,18,Masculino,Gastritis Crónica,1,1268.59
+MED-0963,51,Femenino,Hipertensión Esencial,10,2667.26
+MED-0964,41,Femenino,Hipertensión Esencial,9,453.05
+MED-0965,84,Femenino,Hipertensión Esencial,5,1338.83
+MED-0966,22,Femenino,Gastritis Crónica,10,1022.14
+MED-0967,61,Femenino,Diabetes Tipo 2,11,1903.78
+MED-0968,67,Femenino,Diabetes Tipo 2,13,450.5
+MED-0969,84,Masculino,Migraña,5,1052.36
+MED-0970,20,Femenino,Diabetes Tipo 2,6,1121.93
+MED-0971,81,Masculino,Diabetes Tipo 2,8,4538.99
+MED-0972,52,Masculino,Asma Bronquial,2,494.15
+MED-0973,67,Femenino,Asma Bronquial,10,4595.61
+MED-0974,68,Femenino,Gastritis Crónica,4,2753.12
+MED-0975,86,Masculino,Asma Bronquial,1,1718.08
+MED-0976,34,Femenino,Diabetes Tipo 2,5,1519.64
+MED-0977,73,Femenino,Migraña,7,4618.08
+MED-0978,41,Masculino,Hipertensión Esencial,12,699.37
+MED-0979,87,Masculino,Hipertensión Esencial,1,4018.52
+MED-0980,63,Masculino,Diabetes Tipo 2,5,1376.36
+MED-0981,40,Femenino,Diabetes Tipo 2,13,1108.99
+MED-0982,80,Femenino,Gastritis Crónica,1,314.32
+MED-0983,34,Masculino,Gastritis Crónica,4,3765.54
+MED-0984,60,Masculino,Migraña,5,4897.62
+MED-0985,61,Masculino,Migraña,7,4244.71
+MED-0986,79,Masculino,Migraña,3,4962.29
+MED-0987,47,Femenino,Gastritis Crónica,5,2090.33
+MED-0988,34,Masculino,Asma Bronquial,6,3965.53
+MED-0989,77,Femenino,Diabetes Tipo 2,10,4001.03
+MED-0990,27,Femenino,Hipertensión Esencial,4,2722.84
+MED-0991,73,Femenino,Gastritis Crónica,13,2543.78
+MED-0992,46,Masculino,Diabetes Tipo 2,14,4930.38
+MED-0993,74,Femenino,Migraña,2,3281.05
+MED-0994,24,Masculino,Gastritis Crónica,4,3866.69
+MED-0995,81,Femenino,Asma Bronquial,8,1915.19
+MED-0996,36,Masculino,Migraña,12,1114.6
+MED-0997,25,Masculino,Diabetes Tipo 2,2,4564.62
+MED-0998,28,Masculino,Gastritis Crónica,3,997.81
+MED-0999,50,Masculino,Hipertensión Esencial,3,1903.95
+MED-1000,45,Femenino,Asma Bronquial,11,451.06
